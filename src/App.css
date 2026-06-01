@@ -1,0 +1,32 @@
+
+body {
+  display: flex;
+  font-family: sans-serif;
+  padding: 20px;
+  justify-content: center;
+}
+
+.app-container {
+  max-width: 400px;
+}
+
+input {
+  padding: 6px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: rgb(43, 169, 43); 
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
